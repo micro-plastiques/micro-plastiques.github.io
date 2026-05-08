@@ -1,39 +1,101 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Innovation - Micro Plastiques</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovation | NomEntreprise</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="navbar" id="navbar">
-  <h1>Micro Plastiques</h1>
-  <nav>
-    <a href="index.html">Accueil</a>
-    <a href="innovation.html">Innovation</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Micro-Plastiques</a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="innovation.html" class="active">Innovation</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
 
-<section class="hero">
-  <h2>Notre Technologie</h2>
-  <img src="images/tech.svg" alt="Illustration technique" class="hero-img">
-</section>
+    <!-- Introduction à la technologie -->
+    <section class="tech-intro">
+        <div class="container">
+            <div class="tech-content">
+                <h1>Notre technologie : au cœur de l'innovation</h1>
+                <p>Nous développons des solutions basées sur un premier tri basé sur des caméras et une IA de selection des plastiques afin de répondre aux enjeux chimiques de chaque polymère. Notre technologie est conçue pour être scalable, sécurisée et adaptable à vos besoins spécifiques.</p>
+                <a href="#details" class="btn">En savoir plus</a>
+            </div>
+            <div class="tech-image">
+                <img src="assets/images/tech-schema.png" alt="Notre technologie">
+            </div>
+        </div>
+    </section>
 
-<section class="content">
-  <p>
-    Notre procédé repose sur une combinaison de micro-injection adaptative et de compression isotherme permettant une transformation optimale des polymères recyclés.
-  </p>
-  <p>
-    Grâce à une régulation intelligente, nous obtenons une homogénéité parfaite sans ajout chimique.
-  </p>
-  <img src="images/process.svg" alt="Processus industriel" class="illustration">
-</section>
+    <!-- Détails de la technologie -->
+    <section class="tech-details" id="details">
+        <div class="container">
+            <h2>Comment ça marche ?</h2>
+            <div class="detail-block">
+                <div class="detail-content">
+                    <h3>Étape 1 : Tri intelligent</h3>
+                    <p>Nos robots pilotés par l'IA sont capables de travailler en continue afin, à une vitesse constante, ce qui permet au tri des matériaux de se poursuivre pendant une période prolongée, avec une capacité de détection des différents polymères comme les thermoplastiques, les thermodurcissables et les élastomères.</p>
+                </div>
+                <div class="detail-image">
+                    <img src="assets/images/data-collection.jpg" alt="Collecte de données">
+                </div>
+            </div>
+            <div class="detail-block">
+                <div class="detail-content">
+                    <h3>Étape 2 : Moules dédiés</h3>
+                    <p>Grâce à nos modèles d'apprentissage automatique, nous transformons ces données en recommandations actionnables. Notre IA adapte ses prédictions en fonction de vos retours pour une amélioration continue.</p>
+                </div>
+                <div class="detail-image">
+                    <img src="assets/images/ai-processing.jpg" alt="Traitement par IA">
+                </div>
+            </div>
+            <div class="detail-block">
+                <div class="detail-content">
+                    <h3>Étape 3 : Micro-injection</h3>
+                    <p>Nos tableaux de bord intuitifs vous permettent de visualiser vos KPI en temps réel et de prendre des décisions éclairées. Intégrez nos solutions à vos outils existants via nos API sécurisées.</p>
+                </div>
+                <div class="detail-image">
+                    <img src="assets/images/dashboard.jpg" alt="Tableau de bord">
+                </div>
+            </div>
+        </div>
+    </section>
 
-<footer>
-  <p>© 2026 Micro Plastiques</p>
-</footer>
+
+PET ou PETE : poly(téréphtalate d'éthylène) : utilisé habituellement pour les bouteilles d'eau minérale, de sodas et de jus de fruits, les emballages, les blisters, les rembourrages. Sa dangerosité pour la santé est sujette à débat. Une étude a suggéré que le plastique des bouteilles libère dans l'eau des perturbateurs endocriniens[96], or les conclusions et la méthodologie de cette étude ont été contestées par d'autres experts et des agences de sécurité alimentaire[97] ;
+HDPE ou PEHD : polyéthylène haute densité : certaines bouteilles, flacons, et plus généralement emballages semi-rigides. Considéré comme sans danger pour l'usage alimentaire ;
+V ou PVC : polychlorure de vinyle : utilisé pour les canalisations, tubes, meubles de jardin, revêtements de sol, profilés pour fenêtre, volets, bouteilles de détergents, toiles cirées. Potentiellement dangereux pour l'usage alimentaire (peut contenir des dioxines, du bisphénol A, du mercure, du cadmium) ;
+LDPE ou PEBD : polyéthylène basse densité : bâches, sacs poubelles, sachets, films, récipients souples. Considéré comme sans danger pour l'usage alimentaire ;
+PP : polypropylène : utilisé dans l'industrie automobile (équipements, pare-chocs), jouets, et dans l'industrie alimentaire (emballages). Considéré comme sans danger pour l'usage alimentaire ;
+PS : polystyrène : plaques d'isolation thermique pour le bâtiment, barquettes alimentaires (polystyrène expansé), couverts et gobelets jetables, boitiers de CD, emballages (mousses et films), jouets, ustensiles de cuisine, stylos, etc. Dangereux, notamment en cas de combustion (contient du styrène) ;
+OTHER ou O : tout plastique autre que ceux nommés de 1 à 6. Inclut par exemple les plastiques à base de polycarbonate ; les polycarbonates de bisphénol A sont potentiellement toxiques.
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 NomEntreprise. Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="politique-confidentialite.html">Politique de confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
